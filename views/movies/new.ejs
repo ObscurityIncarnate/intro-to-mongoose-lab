@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%- include('../partials/nav.ejs') %>
+    <h1>create new form</h1>
+    <form action="/movies" method="POST">
+        <div>
+            <p>Movie Name</p>
+            <input type="text" name="name" id="" required>
+        </div>
+        <div>
+            <p>Movie Runtime in minutes</p>
+            <input type="number" name="runtime" id="" required>
+        </div>
+        <div>
+            <p>Movie Genre</p>
+            <input type="text" name="genre" id="" required>
+        </div>
+        <div>
+            <p>Movie Director</p>
+            <input type="text" name="director" id="" required>
+        </div>
+        <div>
+            <p>Movie Age Rating</p>
+            <input type="text" name="age_rating" id="">
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+        
+        
+    </form>
+</body>
+</html>
